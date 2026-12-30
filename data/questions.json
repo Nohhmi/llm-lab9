@@ -1,0 +1,42 @@
+[
+  {
+    "id": "aster-quota",
+    "question": "What is the CURRENT weekly GPU hour quota for project Aster? Return only the number.",
+    "category": "lookup"
+  },
+  {
+    "id": "birch-coordinator",
+    "question": "Who coordinates project Birch under the CURRENT policy? Return only the full name.",
+    "category": "lookup"
+  },
+  {
+    "id": "aster-office",
+    "question": "Which room does the CURRENT project Aster coordinator work in? Return only the room code.",
+    "category": "multi_hop"
+  },
+  {
+    "id": "aster-billing",
+    "question": "Which email address handles billing for project Aster under CURRENT rules? Return only the address.",
+    "category": "multi_hop"
+  },
+  {
+    "id": "aster-cost",
+    "question": "Under CURRENT rules, Aster makes one GPU reservation with 6 daytime and 7 nighttime hours. Include the project rebate and booking fee. What is the total credit cost? Return only the number.",
+    "category": "calculation"
+  },
+  {
+    "id": "birch-cost",
+    "question": "Under CURRENT rules, Birch makes one GPU reservation with 3 daytime and 5 nighttime hours. Include its project rebate and booking fee. What is the total credit cost? Return only the number.",
+    "category": "calculation"
+  },
+  {
+    "id": "birch-cpu",
+    "question": "What is the cost of using the full CURRENT weekly CPU allocation for project Birch? Apply the CPU billing rules, not GPU rules. Return only the credit number.",
+    "category": "calculation"
+  },
+  {
+    "id": "cobalt-date",
+    "question": "What is the exact final presentation date for project Cobalt? Return the date if established in the CURRENT handbook, otherwise UNKNOWN.",
+    "category": "missing"
+  }
+]

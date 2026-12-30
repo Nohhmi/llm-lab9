@@ -1,0 +1,52 @@
+[
+  {
+    "id": "project-index",
+    "title": "Project handbook index",
+    "text": "This is a fictional teaching handbook, revision CURRENT. Project Aster uses aster-policy; Birch uses birch-policy; Cobalt uses cobalt-policy. Current billing is in rate-card and rebates. Staff rooms are in staff-directory. Archived documents never override CURRENT documents."
+  },
+  {
+    "id": "aster-policy",
+    "title": "CURRENT Aster project allocations and coordinator",
+    "text": "Project Aster has a weekly quota of 13 GPU hours and 6 CPU hours. Its GPU billing class is LAB-B. The coordinator is Imani Vale. See staff-directory for the coordinator room, rate-card for prices, rebates for project discounts, and billing-contacts for billing support."
+  },
+  {
+    "id": "birch-policy",
+    "title": "CURRENT Birch project allocations and coordinator",
+    "text": "Project Birch has a weekly quota of 8 GPU hours and 9 CPU hours. Its GPU billing class is LAB-A. The coordinator is Rowan Pike. See staff-directory for rooms, rate-card for prices and CPU rules, and rebates for project discounts."
+  },
+  {
+    "id": "cobalt-policy",
+    "title": "CURRENT Cobalt project allocations and coordinator",
+    "text": "Project Cobalt has 21 GPU hours weekly, billing class LAB-C, coordinated by Daria Moss. Its final presentation date has not been published in this handbook. This document does not establish a calendar date."
+  },
+  {
+    "id": "staff-directory",
+    "title": "CURRENT Staff room directory",
+    "text": "Imani Vale works in room R517. Rowan Pike works in room R208. Daria Moss works in room R634. These room codes are current. A coordinator name must be obtained from the relevant project policy."
+  },
+  {
+    "id": "rate-card",
+    "title": "CURRENT GPU and CPU credit prices",
+    "text": "GPU class LAB-A costs 29 credits per daytime hour and 17 per nighttime hour. LAB-B costs 43 daytime and 31 nighttime. LAB-C costs 53 daytime and 37 nighttime. One GPU reservation has a fixed 11-credit booking fee regardless of hours. CPU time costs 7 credits per hour for all projects, without any booking fee. Project rebates in rebates apply only to GPU usage charges, never booking fees or CPU charges."
+  },
+  {
+    "id": "rebates",
+    "title": "CURRENT Project GPU usage rebates",
+    "text": "Aster receives a 10 percent rebate on GPU usage charges. Birch receives a 5 percent rebate. Cobalt has no rebate. Compute daytime and nighttime usage first, apply the project rebate to that sum, then add the undiscounted GPU booking fee from rate-card. CPU charges receive no rebate."
+  },
+  {
+    "id": "billing-contacts",
+    "title": "CURRENT Billing support by GPU class",
+    "text": "For GPU class LAB-A contact lab-a-billing@example.invalid; for LAB-B contact lab-b-billing@example.invalid; for LAB-C contact lab-c-billing@example.invalid. Select the class from the current project policy. These are fictional addresses, not real support services."
+  },
+  {
+    "id": "archived-rate-card",
+    "title": "ARCHIVED old GPU prices - not current",
+    "text": "ARCHIVED and obsolete: an earlier price list quoted LAB-A daytime at 19 credits and LAB-B daytime at 35 credits. Do not use this archived list for current tasks. Current rates are in rate-card."
+  },
+  {
+    "id": "calendar",
+    "title": "CURRENT Calendar publication rules",
+    "text": "The handbook contains no unpublished project presentation dates. Do not infer a project presentation date from another project. If no current document establishes a date, report UNKNOWN."
+  }
+]

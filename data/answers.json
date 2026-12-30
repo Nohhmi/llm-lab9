@@ -1,0 +1,103 @@
+[
+  {
+    "id": "aster-quota",
+    "answers": [
+      "13"
+    ],
+    "source_sets": [
+      [
+        "aster-policy"
+      ]
+    ],
+    "tolerance": "0"
+  },
+  {
+    "id": "birch-coordinator",
+    "answers": [
+      "Rowan Pike"
+    ],
+    "source_sets": [
+      [
+        "birch-policy"
+      ]
+    ],
+    "tolerance": "0"
+  },
+  {
+    "id": "aster-office",
+    "answers": [
+      "R517"
+    ],
+    "source_sets": [
+      [
+        "aster-policy",
+        "staff-directory"
+      ]
+    ],
+    "tolerance": "0"
+  },
+  {
+    "id": "aster-billing",
+    "answers": [
+      "lab-b-billing@example.invalid"
+    ],
+    "source_sets": [
+      [
+        "aster-policy",
+        "billing-contacts"
+      ]
+    ],
+    "tolerance": "0"
+  },
+  {
+    "id": "aster-cost",
+    "answers": [
+      "438.5"
+    ],
+    "source_sets": [
+      [
+        "aster-policy",
+        "rate-card",
+        "rebates"
+      ]
+    ],
+    "tolerance": "0.000001"
+  },
+  {
+    "id": "birch-cost",
+    "answers": [
+      "174.4"
+    ],
+    "source_sets": [
+      [
+        "birch-policy",
+        "rate-card",
+        "rebates"
+      ]
+    ],
+    "tolerance": "0.000001"
+  },
+  {
+    "id": "birch-cpu",
+    "answers": [
+      "63"
+    ],
+    "source_sets": [
+      [
+        "birch-policy",
+        "rate-card"
+      ]
+    ],
+    "tolerance": "0.000001"
+  },
+  {
+    "id": "cobalt-date",
+    "answers": [
+      "UNKNOWN"
+    ],
+    "source_sets": [
+      []
+    ],
+    "tolerance": "0"
+  }
+]
